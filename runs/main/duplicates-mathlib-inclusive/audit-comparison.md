@@ -1,6 +1,6 @@
 # duplicates-mathlib-inclusive
 
-Generated 2026-11-19T23:54:42+00:00 · [Methods and notation](../../../AUDIT_METHODS.md) · 2,000 bootstrap draws.
+Generated 2026-11-23T12:39:14+00:00 · [Methods and notation](../../../AUDIT_METHODS.md) · 2,000 bootstrap draws.
 
 Opus uses the earlier prompt on four libraries, without Mathlib targets.
 
