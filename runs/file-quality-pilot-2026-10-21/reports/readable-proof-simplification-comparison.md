@@ -1,6 +1,6 @@
 # readable-proof-simplification
 
-Generated 2026-12-05T05:00:16+00:00 · [Methods and notation](../../../AUDIT_METHODS.md) · 2,000 bootstrap draws.
+Generated 2026-12-05T05:56:28+00:00 · [Methods and notation](../../../AUDIT_METHODS.md) · 2,000 bootstrap draws.
 
 ## Library comparison
 
