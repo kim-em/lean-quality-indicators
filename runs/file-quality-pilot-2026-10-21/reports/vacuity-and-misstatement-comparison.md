@@ -1,6 +1,6 @@
 # vacuity-and-misstatement
 
-Generated 2026-12-05T06:01:15+00:00 · [Methods and notation](../../../AUDIT_METHODS.md) · 2,000 bootstrap draws.
+Generated 2026-12-05T13:00:29+00:00 · [Methods and notation](../../../AUDIT_METHODS.md) · 2,000 bootstrap draws.
 
 ## Library comparison
 
