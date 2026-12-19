@@ -1,5 +1,5 @@
 {
-  "checked_epoch": 1796475689.8975787,
+  "checked_epoch": 1797681953.9232101,
   "usage": {
     "session": {
       "percent_used": null,
@@ -7,16 +7,16 @@
       "resets": "unknown"
     },
     "week_all_models": {
-      "percent_used": 100,
+      "percent_used": 75,
       "percent_time_elapsed": 61,
-      "resets": "2026-12-08T04:59:59.744418+00:00"
+      "resets": "2026-12-22T05:00:00+00:00"
     },
     "week_scoped": [
       {
         "model": "Fable",
-        "percent_used": 61,
+        "percent_used": 100,
         "percent_time_elapsed": 61,
-        "resets": "2026-12-08T04:59:59.744557+00:00"
+        "resets": "2026-12-22T05:00:00+00:00"
       }
     ],
     "extra_usage": {
@@ -29,18 +29,6 @@
       "spend_limit_reached": false
     },
     "reset_grants": [
-      {
-        "id": "full-reset-2611",
-        "label": "One full limit reset (November 2026)",
-        "resets_left": 1,
-        "resets_total": 1,
-        "ends_at": "2026-12-10T22:00:00+00:00",
-        "usable_now": true,
-        "clears": [
-          "seven_day",
-          "seven_day_overage_included"
-        ]
-      },
       {
         "id": "launch-2610-fable",
         "label": "New model launch: one Fable reset for Max, Team Premium and Enterprise Premium",
